@@ -1,0 +1,10 @@
+{
+  "song_duration": 10,
+  "silence_duration": 3,
+  "input_directory": "./songs",
+  "output_file": "moms_christmas_jukebox.mp3",
+  "fade_in": 0.1,
+  "fade_out": 0.1,
+  "sample_rate": 44100,
+  "bitrate": "192k"
+}

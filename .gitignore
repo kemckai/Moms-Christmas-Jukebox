@@ -1,0 +1,42 @@
+# Audio files
+songs/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.ogg
+
+# Excluded songs
+excluded/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.cache
+
+# Spotify API credentials (if stored)
+*.env
+spotify_credentials.json
+
+# Generated files
+spotify_song_list.txt
+Moms_playlist.txt
